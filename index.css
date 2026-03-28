@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PAGE */
+body {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ffffff;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    font-size: 38px; /* ↓ slightly smaller */
+    margin-bottom: 42px;
+    letter-spacing: 0.7px;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    margin: 0 10%;
+    gap: 40px;
+}
+
+/* FORM */
+.form-container form {
+    width: 80%;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    padding: 28px; /* ↓ */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px; /* ↓ */
+}
+
+/* FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px; /* ↓ */
+}
+
+/* LABEL */
+label {
+    font-size: 18px; /* ↓ */
+    text-align: center;
+    opacity: 0.9;
+}
+
+/* INPUTS */
+input[type="text"] {
+    padding: 10px; /* ↓ */
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px; /* ↓ */
+    text-align: center;
+    background: rgba(255,255,255,0.95);
+}
+
+
+select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+
+    font-size: 16px;
+    text-align: center;
+
+    background-color: rgba(255,255,255,0.95);
+
+    /* REMOVE ARROW */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+/* SUBMIT BUTTON */
+.form-container input[type="submit"] {
+    grid-column: span 2;
+    padding: 12px; /* ↓ */
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    font-size: 18px; /* ↓ */
+    letter-spacing: 0.3px;
+    color: #fff;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    cursor: pointer;
+}
+
+/* TABLE */
+.table-container table {
+    width: 80%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+/* TABLE CELLS */
+th,
+td {
+    padding: 14px;
+    text-align: center;
+    font-size: 17px; /* ↓ */
+}
+
+/* HEADER */
+th {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+/* ROWS */
+tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* FAVOURITE */
+td:last-child {
+    cursor: pointer;
+    font-weight: bold;
+    color: #ffd369;
+}
